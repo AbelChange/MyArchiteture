@@ -6,9 +6,9 @@
         <item name="colorPrimary">@color/colorPrimary</item>
         <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
         <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:colorEdgeEffect">@color/transparent</item>
+        <item name="colorControlHighlight">@color/trans_white</item>
         <item name="materialButtonStyle">@style/Button</item>
         <item name="imageButtonStyle">@style/ImageButton</item>
     </style>
-
-
 </resources>
